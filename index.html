@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Annoying Alarm Clock</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      color: #333;
+    }
+    table
+    {
+      border-radius: 5px;
+      border:3px;
+      border-color: white;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-top: 50px;
+      color: white;
+    }
+
+    input[type="time"] {
+      padding: 10px;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      border: none;
+      background-color: #e9ddff;
+      color: black;
+    }
+    p
+    {
+      color: white;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      background: #e0bbf8;
+      color: black;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      position: relative;
+    }
+
+    button:hover {
+      animation: wiggle 0.3s infinite;
+    }
+
+    @keyframes wiggle {
+      0% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+      100% { transform: rotate(-2deg); }
+    }
+
+    #alarm {
+      display: none;
+      margin-top: 40px;
+    }
+
+    #snooze {
+      background-color: #b5ead7;
+      position: absolute;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #2d2340; /* darker violet for contrast */
+      border: 3px solid #e0bbf8;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    }
+
+
+  </style>
+</head>
+<body>
+  
+  <div class="container">
+  <h1>😠 Annoying Alarm Clock</h1>
+  <p>Set your alarm and prepare for rage...</p>
+  <table>
+  <input type="time" id="alarmTime" />
+  <br>
+  <button onclick="setAlarm()">Set Alarm</button>
+
+  <div id="alarm">
+    <h2>🚨 WAKE UP! 🚨</h2>
+    <audio id="alarmSound" loop>
+      <source src="C:\Users\Ananya Suresh.D\Downloads\WhatsApp Audio 2025-08-02 at 01.37.56.mpeg" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <br><br>
+    <button onclick="stopAlarm()">Solve Puzzle to Stop</button>
+    <button id="snooze" onclick="fakeSnooze()">Snooze</button>
+  </div class="container">
+  <script>
+    let alarmTimeout;
+
+    function setAlarm() {
+      const alarmTime = document.getElementById("alarmTime").value;
+      if (!alarmTime) {
+        alert("Please set a valid time.");
+        return;
+      }
+
+      // Optional: Send to PHP backend (you can remove if unnecessary)
+      fetch("alarm.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ alarmTime })
+      }).then(res => res.json()).then(data => console.log("PHP Response:", data));
+
+      const now = new Date();
+      const [hour, minute] = alarmTime.split(":").map(Number);
+
+      const alarmDate = new Date();
+      alarmDate.setHours(hour, minute, 0, 0);
+
+      // If alarm time has passed today, set for tomorrow
+      if (alarmDate <= now) {
+        alarmDate.setDate(alarmDate.getDate() + 1);
+      }
+
+      let timeToAlarm = alarmDate - now;
+
+      // Chaos delay (optional) - comment this out if exact time needed
+      // const chaos = Math.floor(Math.random() * 600000) - 300000;
+      // timeToAlarm += chaos;
+
+      console.log("Alarm will go off at:", alarmDate.toLocaleString());
+      alert("Alarm set for: " + alarmDate.toLocaleTimeString());
+
+      alarmTimeout = setTimeout(triggerAlarm, timeToAlarm);
+    }
+
+    function triggerAlarm() {
+      document.getElementById("alarm").style.display = "block";
+      document.getElementById("alarmSound").play();
+      moveSnooze();
+    }
+
+    function stopAlarm() {
+      const answer = prompt("Solve this: The more of me you take, the more you leave behind. What am I?");
+      if (answer.trim().toLowerCase() === "footsteps") {
+        clearTimeout(alarmTimeout);
+        document.getElementById("alarm").style.display = "none";
+        const sound = document.getElementById("alarmSound");
+        sound.pause();
+        sound.currentTime = 0;
+        alert("You survived... for now.");
+      } else {
+        alert("Wrong answer! Alarm continues...");
+      }
+    }
+
+    function fakeSnooze() {
+      alert("You really thought that would work? 😈");
+    }
+
+    function moveSnooze() {
+      const snoozeBtn = document.getElementById("snooze");
+      setInterval(() => {
+        const x = Math.floor(Math.random() * (window.innerWidth - 100));
+        const y = Math.floor(Math.random() * (window.innerHeight - 100));
+        snoozeBtn.style.left = x + "px";
+        snoozeBtn.style.top = y + "px";
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>

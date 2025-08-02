@@ -1,0 +1,40 @@
+{"type":"yawn","timestamp":"2025-08-01T18:54:25.299Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:54:31.645Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:54:33.329Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:54:47.509Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:55:02.502Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:55:18.136Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:55:33.133Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:55:48.134Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:56:03.139Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:56:18.134Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:56:33.140Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:56:48.144Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:57:03.146Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:57:18.140Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:57:33.131Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:57:48.145Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:58:03.133Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:58:18.144Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:58:33.140Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:58:48.141Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:59:03.130Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T18:59:18.146Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T18:59:33.130Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T18:59:48.138Z","details":"Auto Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:00:02.579Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:00:18.137Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:00:33.140Z","details":"Auto Detected: face_not_visible"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:00:48.130Z","details":"Auto Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T19:01:03.143Z","details":"Auto Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T19:01:19.210Z","details":"Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:01:31.285Z","details":"Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T19:01:32.768Z","details":"Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T19:01:33.213Z","details":"Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T19:01:33.441Z","details":"Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:02:18.203Z","details":"Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T19:02:54.411Z","details":"Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:03:03.520Z","details":"Detected: face_not_visible"}
+{"type":"yawn","timestamp":"2025-08-01T19:10:06.847Z","details":"Detected: yawn"}
+{"type":"yawn","timestamp":"2025-08-01T19:10:16.406Z","details":"Detected: yawn"}
+{"type":"face_not_visible","timestamp":"2025-08-01T19:10:37.022Z","details":"Detected: face_not_visible"}
